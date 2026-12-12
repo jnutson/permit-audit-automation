@@ -1,0 +1,28 @@
+.panel { padding: 20px 22px; }
+.grid { display: grid; grid-template-columns: minmax(260px, 340px) 1fr; gap: 28px; }
+.stepper { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; align-content: start; }
+.step { display: grid; grid-template-columns: 20px 1fr; gap: 12px; padding-bottom: 16px; position: relative; }
+.step:not(:last-child)::before { content: ""; position: absolute; left: 9.5px; top: 22px; bottom: 2px; width: 1px; background: var(--border); }
+.step > :first-child { margin-top: 2px; }
+.icon { width: 18px; height: 18px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 0.7rem; font-weight: 700; line-height: 1; }
+.iconPending { border: 2px solid var(--border); }
+.iconDone { background: var(--accent); color: #fff; }
+.iconError { background: var(--high); color: #fff; }
+.stepHead { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; }
+.stepLabel { font-weight: 600; }
+.pending .stepLabel { color: var(--muted); font-weight: 500; }
+.running .stepLabel { color: var(--accent); }
+.time { color: var(--muted); font-size: 0.8rem; }
+.detail { color: var(--muted); font-size: 0.88rem; margin-top: 2px; }
+.logWrap { display: flex; flex-direction: column; min-width: 0; }
+.logTitle { font-size: 0.78rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin-bottom: 8px; }
+.log { flex: 1; min-height: 190px; max-height: 260px; overflow-y: auto; background: #14201d; color: #cfe3dc; border-radius: 8px; padding: 12px 14px; font-family: var(--mono); font-size: 0.8rem; line-height: 1.55; }
+.logEmpty { color: #7d9a91; }
+.line { display: flex; gap: 10px; }
+.ts { color: #6f8c82; flex: none; }
+.tag { color: #8fd3bd; flex: none; min-width: 64px; }
+.msg { min-width: 0; overflow-wrap: anywhere; }
+.summary { margin: 16px 0 0; padding-top: 14px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; }
+.summary strong { color: var(--ink); }
+.alert { margin-top: 16px; background: var(--high-soft); color: var(--high); border: 1px solid #f3c6c1; border-radius: 8px; padding: 12px 14px; font-weight: 500; }
+@media (max-width: 900px) { .grid { grid-template-columns: 1fr; gap: 20px; } }

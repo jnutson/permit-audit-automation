@@ -1,7 +1,7 @@
 // Smoke test: confirms both API keys work. Run with `npm run smoke`.
 // Costs a fraction of a cent: one tiny Claude call and one Tavily search credit.
 import Anthropic from "@anthropic-ai/sdk";
-import { createClients } from "./clients.js";
+import { createClients } from "../src/lib/clients";
 
 async function checkAnthropic(client: Anthropic, model: string): Promise<string> {
   const response = await client.messages.create({

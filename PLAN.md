@@ -1,5 +1,7 @@
 # Demo Plan: CEQA Permit Review Copilot (narrow cut)
 
+> **Status: built.** Where this plan and the code differ, the README is current. Changes made while building: two screens (queue and a combined live-analysis/results page), email is a demo outbox with no provider or extra env vars, Appendix G was added as an input, and Riverside municipal code is covered via riversideca.gov-hosted excerpts.
+
 **One-line narrative:** one click turns the Mikasa Luxury Villas Initial Study/MND into an evidence-cited review, a map of who must sign off, and drafted outreach to those parties, with Tavily doing all outside research against government sources.
 
 Subject: Mikasa Luxury Villas Residential Development, City of Riverside, Case PR-2021-001114 (GPA + Rezone + Design Review), 117 multifamily units on 4.54 acres, 3 parcels.
