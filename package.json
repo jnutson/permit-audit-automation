@@ -1,0 +1,24 @@
+{
+  "name": "permit-audit-automation",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Hackathon: automated permit auditing with Claude (Anthropic) and Tavily",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "smoke": "tsx src/smoke.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0",
+    "@tavily/core": "^1.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
