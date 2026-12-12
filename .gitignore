@@ -1,0 +1,38 @@
+# Secrets — keep real keys out of this public repo
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+.next/
+.turbo/
+npm-debug.log*
+coverage/
+
+# Local data / outputs (permit PDFs, scraped pages, audit results)
+data/
+output/
+*.log
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Claude Code local settings
+.claude/settings.local.json
